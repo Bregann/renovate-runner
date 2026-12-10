@@ -7,6 +7,8 @@ module.exports = {
     'Bregann/Clogger',
     'Bregann/CommsSender',
     'Bregann/Orbit',
+    'Bregann/ProjectMonitor',
+    'Bregann/Rabbithole',
     'Bregann/RetroTrack',
     'Bregann/ShutterStream',
   ],

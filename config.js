@@ -6,6 +6,7 @@ module.exports = {
     'Bregann/BreganTwitchBot',
     'Bregann/Clogger',
     'Bregann/CommsSender',
+    'Bregann/Fledge',
     'Bregann/Orbit',
     'Bregann/ProjectMonitor',
     'Bregann/Rabbithole',
